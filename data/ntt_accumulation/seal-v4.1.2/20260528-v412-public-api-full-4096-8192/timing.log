@@ -1,0 +1,27 @@
+[run]
+run_started_at=2026-05-28T10:40:16+09:00
+run_id=20260528-v412-public-api-full-4096-8192
+machine_id=ruhe-intel-r-core-tm-ultra-7-265
+iterations=3
+trial_count=7
+output_csv=data/ntt_accumulation/seal-v4.1.2/20260528-v412-public-api-full-4096-8192/raw.csv
+env_json=data/ntt_accumulation/seal-v4.1.2/20260528-v412-public-api-full-4096-8192/env.json
+seal_dir=/tmp/SEAL-v4.1.2-build/cmake
+seal_version_slug=seal-v4.1.2
+degree_list=4096 8192
+list_shapes=16x32 32x16
+modes=normal_accumulate ntt_accumulate
+
+[degree 4096]
+started_at=2026-05-28T10:40:16+09:00
+finished_at=2026-05-28T10:40:23+09:00
+elapsed_seconds=7
+pattern_count=4
+
+[degree 8192]
+started_at=2026-05-28T10:40:23+09:00
+finished_at=2026-05-28T10:40:47+09:00
+elapsed_seconds=24
+pattern_count=4
+
+run_finished_at=2026-05-28T10:40:47+09:00
